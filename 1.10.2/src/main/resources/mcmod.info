@@ -1,0 +1,8 @@
+[{
+  "modid": "massbuild",
+  "name": "Mass Builder",
+  "description": "建築の杖と /mb コマンドで、ブロックを消費せずに一括設置する。範囲・壁・床・線（柱）・面延長と、元に戻す機能。大量の設置は数tickに分けて行う。ホストと全員に必要。",
+  "version": "1.0.0",
+  "mcversion": "1.10.2",
+  "authorList": ["Claude"]
+}]
